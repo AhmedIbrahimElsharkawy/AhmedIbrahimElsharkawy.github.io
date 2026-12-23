@@ -14,10 +14,10 @@ course_id: RT5301-01
 schedule:
   - week: 1st
     description: Introduction to HCI Research (What is HCI?, curriculum, historical context, research methods, contribution types)
-    note: 
+    note:
   - week: 2nd
     description: Interaction Design (Interfaces - Part 1) "Command-based, WIMP, GUIs, Web, Mobile."
-    note: 
+    note:
   - week: 3rd
     description: Interaction Design (Interfaces - Part 2 & 3)"VR interfaces, AR & MR interfaces, Haptic; InfoVis, dashboards, consumer electronics, shareable interfaces, BCI."
     note:
@@ -29,7 +29,7 @@ schedule:
     note:
   - week: 6th
     description: The Psychology of Everyday Actions (Gulfs of execution and evaluation, human cognition and emotion)
-    note: 
+    note:
   - week: 7th
     description: Theories and Principles (Usability heuristics for UI design)
     note:
@@ -45,7 +45,7 @@ schedule:
 
   - week: 11th
     description: Experimental Research & Design III (Significance testing, counter-balancing, within-group vs. between-group design)
-    note: 
+    note:
   - week: 12th
     description: HCI Research Methods & Prototyping Overview (Surveys, interviews, contextual inquiry, focus groups)
     note:
@@ -54,10 +54,10 @@ schedule:
     note:
   - week: 14th
     description: Innovating for People (Human-Centered Design Methods (Looking, understanding, making))
-    note: 
+    note:
   - week: 15th
     description: Guidelines of Human-AI Interaction Design; Introduction to Human-AI Interaction topics (XR, Physical AI, Embodied Agents)
-    note: 
+    note:
   - week: 16th
     description: Final-term break (No exam; possible individual presentations)
     note:
@@ -65,11 +65,13 @@ schedule:
 
 {% comment %}
 ## Course Overview
+
 ... (hidden)
 {% endcomment %}
 
 {% comment %}
 ## Prerequisites
+
 ... (hidden)
 {% endcomment %}
 
@@ -85,6 +87,6 @@ schedule:
 ## Grading
 
 - Attendance 10%
-- Homework Assignment 30% 
+- Homework Assignment 30%
 - Individual Presentation 30%
 - Audience Feedback 30%

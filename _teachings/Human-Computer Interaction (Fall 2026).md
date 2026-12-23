@@ -63,11 +63,11 @@ schedule:
 
 ## Textbooks
 
-- **T1:** *Interaction Design: Beyond Human-Computer Interaction*, 4th ed., Jenny Preece, Helen Sharp, and Yvonne Rogers (Wiley, 2015).
-- **T2:** *The Design of Everyday Things: Revised and Expanded Edition*, Don Norman (Basic Books, 2013).
-- **T3:** *Research Methods in Human-Computer Interaction*, 2nd ed., Jonathan Lazar, Jinjuan Heidi Feng, and Harry Hochheiser (Morgan Kaufmann).
-- **T4:** *Human-Computer Interaction: An Empirical Research Perspective*, I. Scott MacKenzie (Morgan Kaufmann, 2013).
-- **T5:** *Innovating for People: Handbook of Human-Centered Design Methods*, LUMA Institute (2012).
+- **T1:** _Interaction Design: Beyond Human-Computer Interaction_, 4th ed., Jenny Preece, Helen Sharp, and Yvonne Rogers (Wiley, 2015).
+- **T2:** _The Design of Everyday Things: Revised and Expanded Edition_, Don Norman (Basic Books, 2013).
+- **T3:** _Research Methods in Human-Computer Interaction_, 2nd ed., Jonathan Lazar, Jinjuan Heidi Feng, and Harry Hochheiser (Morgan Kaufmann).
+- **T4:** _Human-Computer Interaction: An Empirical Research Perspective_, I. Scott MacKenzie (Morgan Kaufmann, 2013).
+- **T5:** _Innovating for People: Handbook of Human-Centered Design Methods_, LUMA Institute (2012).
 - **Additional readings:** State-of-the-art HCI papers from ACM CHI, UIST, CSCW, and UbiComp.
 
 ## Grading

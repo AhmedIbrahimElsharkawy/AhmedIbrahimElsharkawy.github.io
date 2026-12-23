@@ -62,11 +62,13 @@ schedule:
 
 {% comment %}
 ## Course Overview
+
 ... (hidden)
 {% endcomment %}
 
 {% comment %}
 ## Prerequisites
+
 ... (hidden)
 {% endcomment %}
 

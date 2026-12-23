@@ -6,12 +6,12 @@ instructors: Prof. SeungJun Kim (Main lecturer) & Dr. Ahmed Elsharkawy (Teaching
 year: 2025
 term: Fall
 time: Friday, 1:00-3:00 PM
-course_id: RT6303-01 
+course_id: RT6303-01
 
 # New schedule schema (3 columns): week / description / note
 schedule:
   - week: 1st
-    description: Where and how can we find the state-of-the-art HCI studies? 
+    description: Where and how can we find the state-of-the-art HCI studies?
     note:
   - week: 2nd
     description: Introduction to HCI+AI studies of your interest (Looking/ Understanding/ Making)
@@ -23,7 +23,7 @@ schedule:
     description: ACM Computing Surveys (CSUR) "Decompose the samples into a diagram (HCI+AI trends)."
     note:
   - week: 5th
-    description: Collecting the HCI+AI literature to review (ACM SIGCHI papers) 
+    description: Collecting the HCI+AI literature to review (ACM SIGCHI papers)
     note:
   - week: 6th
     description: When do we have to write a literature review? (Chronological / Thematic)
@@ -41,7 +41,7 @@ schedule:
     description: When do we have to write a literature review? "Write your literature review."
     note:
   - week: 11th
-    description: Set initial RQs and RHs of your HCI+AI study 
+    description: Set initial RQs and RHs of your HCI+AI study
     note:
   - week: 12th
     description: Refine the RQs and RHs based on your literature reviews
@@ -62,11 +62,13 @@ schedule:
 
 {% comment %}
 ## Course Overview
+
 ... (hidden)
 {% endcomment %}
 
 {% comment %}
 ## Prerequisites
+
 ... (hidden)
 {% endcomment %}
 
