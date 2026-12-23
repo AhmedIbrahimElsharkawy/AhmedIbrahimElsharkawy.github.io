@@ -2,7 +2,7 @@
 ---
 <div class="row">
   {% if site.enable_publication_thumbnails %}
-    <div class="col col-sm-4 abbr">
+    <div class="col col-sm-4 abbr{% if entry.preview_inset %} inset-preview px-4{% endif %}">
       {%- comment -%}
         {%- if entry.abbr -%}
           {%- if site.data.venues[entry.abbr] -%}
